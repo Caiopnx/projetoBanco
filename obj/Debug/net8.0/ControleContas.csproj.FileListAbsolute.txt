@@ -1,0 +1,14 @@
+C:\Users\caiop\Downloads\ControleContasFixed\bin\Debug\net8.0\ControleContas.exe
+C:\Users\caiop\Downloads\ControleContasFixed\bin\Debug\net8.0\ControleContas.deps.json
+C:\Users\caiop\Downloads\ControleContasFixed\bin\Debug\net8.0\ControleContas.runtimeconfig.json
+C:\Users\caiop\Downloads\ControleContasFixed\bin\Debug\net8.0\ControleContas.dll
+C:\Users\caiop\Downloads\ControleContasFixed\bin\Debug\net8.0\ControleContas.pdb
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.AssemblyInfoInputs.cache
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.AssemblyInfo.cs
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.csproj.CoreCompileInputs.cache
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.dll
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\refint\ControleContas.dll
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.pdb
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ControleContas.genruntimeconfig.cache
+C:\Users\caiop\Downloads\ControleContasFixed\obj\Debug\net8.0\ref\ControleContas.dll
